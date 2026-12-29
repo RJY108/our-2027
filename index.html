@@ -5,16 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#09090a">
 <title>陪你跨年 · 2027</title>
-<link rel="preload" as="font" type="font/woff2" href="media/long-cang.woff2" crossorigin>
 <style>
-@font-face{
- font-family:'Long Cang';font-weight:400;font-style:normal;font-display:swap;
- src:url('media/long-cang.woff2') format('woff2');
-}
 *{box-sizing:border-box}
 :root{
  color-scheme:dark;
- --song:'Long Cang','STKaiti','KaiTi','Kaiti SC','Songti SC','STSong',serif;
+ --song:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;
  --ink:0 1px 6px #38122588,0 0 .38em #ffd4df6b,0 0 1.25em #fda7cd45;
 }
 body{margin:0;background:black;color:#fff3fb;font-family:var(--song);user-select:none;overflow:hidden;-webkit-tap-highlight-color:transparent}
@@ -43,7 +38,7 @@ nav svg{width:18px;height:18px;stroke:currentColor;stroke-linecap:round;stroke-l
 #intro{pointer-events:auto;cursor:pointer;width:100%;height:100%}
 #intro:active{transform:none}
 #intro:focus-visible{outline-offset:-7px}
-#happy{position:absolute;display:flex;align-items:center;gap:.84em;white-space:nowrap;font-weight:400;font-size:clamp(25px,min(3.55vw,6.1vh),80px);text-indent:.44em;letter-spacing:.44em;color:#fff1ed;text-shadow:var(--ink);opacity:0}
+#happy{position:absolute;display:flex;align-items:center;gap:1em;white-space:nowrap;font-weight:400;font-size:clamp(20px,min(2.78vw,4.55vh),60px);text-indent:.56em;letter-spacing:.56em;color:#fff1ed;text-shadow:var(--ink);opacity:0}
 #happy i{width:2em;height:1px;background:linear-gradient(90deg,transparent,#ffdfda);position:relative}
 #happy i:last-child{transform:scaleX(-1)}
 #happy i:after{content:"";position:absolute;right:-.15em;top:50%;width:.36em;height:.53em;background:#fff1d9;transform:translateY(-50%);clip-path:polygon(50% 0,62% 37%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 37%)}
@@ -52,25 +47,23 @@ nav svg{width:18px;height:18px;stroke:currentColor;stroke-linecap:round;stroke-l
 #hint svg{height:1.55em;stroke:currentColor;fill:none;stroke-width:1.25}
 #hint path{animation:touch 2s infinite}
 @keyframes touch{0%,100%{transform:translateY(0);opacity:.3}50%{transform:translateY(3px);opacity:1}}
-.copy{position:absolute;top:45%;transform:translateY(-50%);margin:0;font-size:clamp(24px,min(5.38vw,9vh),110px);letter-spacing:.11em;text-indent:.11em;font-weight:400;white-space:nowrap;line-height:1.45;text-shadow:var(--ink)}
+.copy{position:absolute;top:45%;transform:translateY(-50%);margin:0;font-size:clamp(22px,min(4.3vw,7.7vh),88px);letter-spacing:.18em;text-indent:.18em;font-weight:400;white-space:nowrap;line-height:1.45;text-shadow:var(--ink)}
 .copy span{display:inline-block;text-indent:0}
 #actions{position:absolute;top:56.5%;display:flex;gap:clamp(20px,3.8vw,58px);opacity:0}
 .choice{pointer-events:auto;border-radius:100px;width:clamp(103px,10.2vw,180px);height:clamp(45px,6.5vh,68px);font-size:clamp(18px,1.56vw,26px);letter-spacing:.2em;text-indent:.2em;background:#4a243959;border:1px solid #ffdfeb9c;box-shadow:inset 0 0 20px #f6c0e619}
 #yes{background:linear-gradient(115deg,#fff6f4,#f8d7db);color:#613240;box-shadow:0 3px 30px #ffe1de22,inset 0 0 8px #fff6}
-.choice{font-size:clamp(20px,min(2.1vw,4vh),34px);text-shadow:0 0 9px #ffe3f745}
-#yes{text-shadow:none}
-#ending .copy{top:46.5%;font-size:clamp(22px,min(5.35vw,8.6vh),105px)}
-#postscript{position:absolute;top:57%;font-size:clamp(18px,min(2.58vw,4.6vh),56px);letter-spacing:.18em;text-indent:.18em;color:#fff4f2;text-shadow:var(--ink)}
+#ending .copy{top:46.5%;font-size:clamp(20px,min(4.65vw,7.6vh),84px)}
+#postscript{position:absolute;top:57%;font-size:clamp(16px,min(2.15vw,4.1vh),40px);letter-spacing:.3em;text-indent:.3em;color:#fff4f2;text-shadow:var(--ink)}
 #back{pointer-events:auto}
 #memories{position:fixed;inset:0;pointer-events:none}
 #memories figcaption{
  position:absolute;top:42%;transform:translate(-50%,-50%);text-align:center;
- font:400 min(2.72vw,5.1vh)/1.7 var(--song);
- white-space:nowrap;letter-spacing:.035em;color:#fff6f1;
+ font:400 min(2.35vw,4.7vh)/1.86 'STKaiti','KaiTi','Kaiti SC',var(--song);
+ white-space:nowrap;letter-spacing:.07em;color:#fff6f1;
  text-shadow:var(--ink);
 }
 #memories figcaption span{display:inline-block}
-#memories .long{font-size:min(2.49vw,4.84vh)}
+#memories .long{font-size:min(2.18vw,4.7vh)}
 #memories .pair{font-size:min(2.86vw,5vh);letter-spacing:.08em;line-height:1.52}
 #memories .portrait{top:14%;font-size:min(2.85vw,5vh)}
 #memories .together{top:65%;font-size:min(2.3vw,3.95vh);line-height:1.48}
@@ -79,27 +72,27 @@ nav svg{width:18px;height:18px;stroke:currentColor;stroke-linecap:round;stroke-l
 #letter{
  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
  text-align:center;white-space:nowrap;color:#fff2f1;
- font:400 min(4.83vw,5.45vh)/1.83 var(--song);
- text-shadow:0 0 .5em #ff96b455;letter-spacing:.07em;
+ font:400 min(4.75vw,4.9vh)/1.91 'STKaiti','KaiTi','Kaiti SC',var(--song);
+ text-shadow:0 0 .5em #ff96b455;letter-spacing:.09em;
 }
 #letter span{display:inline-block;opacity:0}
 #letter div:last-child{
  margin-top:.55em;font-size:1.55em;letter-spacing:.24em;text-indent:.24em;
  color:#ffc0d1;line-height:1.5;text-shadow:0 0 .32em #ff759955,0 0 1.15em #ff627fa6;
 }
-@media(max-aspect-ratio:9/10){#letter{font-size:5.8vw;line-height:2.1}}
+@media(max-aspect-ratio:9/10){#letter{font-size:5.05vw;line-height:2.2}}
 @media(max-aspect-ratio:1/1){
- #memories figcaption{top:63%;font-size:min(6vw,3.9vh);line-height:1.65}
- #memories .long{font-size:min(5.33vw,3.8vh)}
+ #memories figcaption{top:63%;font-size:min(5.25vw,3.65vh);line-height:1.65}
+ #memories .long{font-size:min(4.88vw,3.65vh)}
  #memories .pair{font-size:min(6.8vw,5.4vh)}
  #memories .pair br{display:none}
  #memories .portrait{top:20%;font-size:min(6.2vw,4.7vh)}
  #memories .together{top:63%;font-size:min(5.1vw,3.55vh)}
  #memories .trip{top:68%;font-size:min(5.7vw,3.9vh)}
- #memories .story{font-size:min(5.86vw,3.2vh);line-height:1.51;top:64%}
+ #memories .story{font-size:min(4.95vw,3.05vh);line-height:1.56;top:63%}
 }
 @media (hover:hover){nav button:hover,.choice:hover,#yes:hover{transform:translateY(-2px);box-shadow:0 0 26px #ff92d775,inset 0 0 12px #fff3}nav button:hover{background:#fee8ff24}}
-@media(max-aspect-ratio:9/10){nav{top:max(env(safe-area-inset-top),16px);right:16px;gap:9px}nav button{width:35px;height:35px}#happy{font-size:7.45vw;gap:.7em}#happy i{width:1.6em}.copy{font-size:8.8vw}#ending .copy{font-size:8.4vw}#actions{top:56%}.bottom{top:91.8%}}
+@media(max-aspect-ratio:9/10){nav{top:max(env(safe-area-inset-top),16px);right:16px;gap:9px}nav button{width:35px;height:35px}#happy{font-size:5.3vw;gap:.7em}#happy i{width:1.6em}.copy{font-size:7.5vw}#ending .copy{font-size:6.85vw}#actions{top:56%}.bottom{top:91.8%}}
 @media(pointer:coarse){#hint svg{display:none}}
 @media(max-height:500px){nav{top:12px;right:14px}nav button{width:32px;height:32px}.choice{height:37px;width:94px}.bottom{font-size:11px}#actions{top:59%}}
 @media(prefers-reduced-motion:reduce){#hint path{animation:none}}
@@ -646,7 +639,7 @@ const photos=Array.from(album.querySelectorAll('figure'),figure=>{
 // Start the hold on the frame where the last character has fully appeared.
 const captionStart=1.24,captionTravel=.97,glyphFade=.48;
 const enterDuration=captionStart+captionTravel+glyphFade;
-const holdDuration=3,slideDuration=enterDuration+holdDuration;
+const holdDuration=2.7,slideDuration=enterDuration+holdDuration;
 const rim=make(520,i=>({
  side:i%4,position:random()-.5,distance:(random()-.38)*random(),
  phase:random()*tau,radius:random(),speed:1.3+random()*2.8
@@ -884,7 +877,7 @@ function messageDots(text){
  const center=H*(small ? .833:.829);
  const dots=[];
  const mask=surface(count*64,84),g=mask.getContext('2d',{willReadFrequently:true});
- g.font='400 61px "Long Cang","STKaiti","KaiTi","Kaiti SC","Songti SC",serif';
+ g.font='600 55px "STKaiti","KaiTi","Kaiti SC","Songti SC",serif';
  g.textBaseline='middle';g.textAlign='center';g.fillStyle='white';
  lines.forEach((line,row)=>{
   g.clearRect(0,0,mask.width,mask.height);
